@@ -1,0 +1,7 @@
+knowledge:
+  - file: cost-model.md
+    summary: Moving cost ranges by household size, distance, and move method. Seasonal adjustments, accessorial charges, truck rental rates.
+  - file: state-requirements.md
+    summary: State-specific DMV deadlines, vehicle registration windows, no-income-tax states, community property states, professional license reciprocity notes.
+  - file: moving-calendar.md
+    summary: Optimal and worst times to move by month. Peak season pricing, off-peak discounts, lease renewal patterns.

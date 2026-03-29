@@ -1,0 +1,12 @@
+# Runtime state
+**/.openclaw/
+**/workspace-state.json
+
+# Secrets
+secrets.env
+*.env
+!*.env.template
+
+# OS
+.DS_Store
+Thumbs.db
